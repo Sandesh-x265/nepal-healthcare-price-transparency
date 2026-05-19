@@ -1,0 +1,13 @@
+service_name,category
+General Consultation,Consultation
+OPD Registration,Consultation
+Blood Test - CBC,Lab
+Blood Glucose Test,Lab
+Urine Analysis,Lab
+X-Ray,Imaging
+CT Scan,Imaging
+MRI Brain,Imaging
+Appendectomy,Surgery
+Dental Cleaning,Dental
+ECG,Cardiology
+Ultrasound,Imaging

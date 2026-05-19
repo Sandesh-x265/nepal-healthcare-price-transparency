@@ -1,0 +1,65 @@
+2026-05-19 13:17:46 INFO healthcare_scraper - Starting scraping process
+2026-05-19 13:17:46 INFO healthcare_scraper - Generated 5 mock hospital HTML pages in C:\Users\sande\Desktop\projects\New folder\etl_project\scraper\sample_html
+2026-05-19 13:17:46 INFO healthcare_scraper - Processing hospital page annapurna_health_center.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Service in annapurna_health_center.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Extracted 3 records from annapurna_health_center.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Processing hospital page mountain_medical_hospital.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Service: in mountain_medical_hospital.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Service: in mountain_medical_hospital.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Service: in mountain_medical_hospital.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Extracted 0 records from mountain_medical_hospital.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Processing hospital page pashupati_clinic.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Procedure in pashupati_clinic.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Procedure in pashupati_clinic.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Extracted 0 records from pashupati_clinic.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Processing hospital page nagmati_laboratory.html
+2026-05-19 13:17:46 WARNING healthcare_scraper - Unable to parse price for service Item in nagmati_laboratory.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Extracted 3 records from nagmati_laboratory.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Processing hospital page gorkha_surgery_center.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Extracted 0 records from gorkha_surgery_center.html
+2026-05-19 13:17:46 INFO healthcare_scraper - Saved 6 records to C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.json and C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.csv
+2026-05-19 13:17:46 INFO healthcare_scraper - Scraping completed successfully with 6 records
+2026-05-19 13:18:48 INFO healthcare_scraper - Starting scraping process
+2026-05-19 13:18:48 INFO healthcare_scraper - Processing hospital page annapurna_health_center.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Service in annapurna_health_center.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Extracted 3 records from annapurna_health_center.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Processing hospital page gorkha_surgery_center.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Extracted 0 records from gorkha_surgery_center.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Processing hospital page mountain_medical_hospital.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Service: in mountain_medical_hospital.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Service: in mountain_medical_hospital.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Service: in mountain_medical_hospital.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Extracted 0 records from mountain_medical_hospital.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Processing hospital page nagmati_laboratory.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Item in nagmati_laboratory.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Extracted 3 records from nagmati_laboratory.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Processing hospital page pashupati_clinic.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Procedure in pashupati_clinic.html
+2026-05-19 13:18:48 WARNING healthcare_scraper - Unable to parse price for service Procedure in pashupati_clinic.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Extracted 0 records from pashupati_clinic.html
+2026-05-19 13:18:48 INFO healthcare_scraper - Saved 6 records to C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.json and C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.csv
+2026-05-19 13:18:48 INFO healthcare_scraper - Scraping completed successfully with 6 records
+2026-05-19 13:26:41 INFO healthcare_scraper - Starting scraping process
+2026-05-19 13:26:41 INFO healthcare_scraper - Processing hospital page annapurna_health_center.html
+2026-05-19 13:26:41 INFO healthcare_scraper - Processing hospital page gorkha_surgery_center.html
+2026-05-19 13:26:41 INFO healthcare_scraper - Processing hospital page mountain_medical_hospital.html
+2026-05-19 13:26:41 INFO healthcare_scraper - Processing hospital page nagmati_laboratory.html
+2026-05-19 13:26:41 INFO healthcare_scraper - Processing hospital page pashupati_clinic.html
+2026-05-19 13:26:41 INFO healthcare_scraper - Saved 11 records to C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.json and C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.csv
+2026-05-19 13:26:41 INFO healthcare_scraper - Scraping completed successfully with 11 records
+2026-05-19 13:27:27 INFO healthcare_scraper - Starting scraping process
+2026-05-19 13:27:27 INFO healthcare_scraper - Processing hospital page annapurna_health_center.html
+2026-05-19 13:27:27 INFO healthcare_scraper - Processing hospital page gorkha_surgery_center.html
+2026-05-19 13:27:27 INFO healthcare_scraper - Processing hospital page mountain_medical_hospital.html
+2026-05-19 13:27:27 INFO healthcare_scraper - Processing hospital page nagmati_laboratory.html
+2026-05-19 13:27:27 INFO healthcare_scraper - Processing hospital page pashupati_clinic.html
+2026-05-19 13:27:27 INFO healthcare_scraper - Saved 11 records to C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.json and C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.csv
+2026-05-19 13:27:27 INFO healthcare_scraper - Scraping completed successfully with 11 records
+2026-05-19 13:29:05 INFO healthcare_scraper - Starting scraping process
+2026-05-19 13:29:05 INFO healthcare_scraper - Processing hospital page annapurna_health_center.html
+2026-05-19 13:29:05 INFO healthcare_scraper - Processing hospital page gorkha_surgery_center.html
+2026-05-19 13:29:05 INFO healthcare_scraper - Processing hospital page mountain_medical_hospital.html
+2026-05-19 13:29:06 INFO healthcare_scraper - Processing hospital page nagmati_laboratory.html
+2026-05-19 13:29:06 INFO healthcare_scraper - Processing hospital page pashupati_clinic.html
+2026-05-19 13:29:06 INFO healthcare_scraper - Saved 11 records to C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.json and C:\Users\sande\Desktop\projects\New folder\etl_project\data\raw\hospital_prices_raw.csv
+2026-05-19 13:29:06 INFO healthcare_scraper - Scraping completed successfully with 11 records

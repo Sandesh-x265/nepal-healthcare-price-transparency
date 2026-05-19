@@ -1,0 +1,79 @@
+[
+  {
+    "hospital_name": "Annapurna Health Center",
+    "location": "Kathmandu",
+    "service_name": "Consultation",
+    "category": "Consultation",
+    "price_npr": 600
+  },
+  {
+    "hospital_name": "Annapurna Health Center",
+    "location": "Kathmandu",
+    "service_name": "Blood Test",
+    "category": "Lab",
+    "price_npr": 450
+  },
+  {
+    "hospital_name": "Annapurna Health Center",
+    "location": "Kathmandu",
+    "service_name": "MRI",
+    "category": "Imaging",
+    "price_npr": 12500
+  },
+  {
+    "hospital_name": "Mountain Medical Hospital",
+    "location": "Bhaktapur",
+    "service_name": "Consultation",
+    "category": "Consultation",
+    "price_npr": 500
+  },
+  {
+    "hospital_name": "Mountain Medical Hospital",
+    "location": "Bhaktapur",
+    "service_name": "Dental Cleaning",
+    "category": "Dental",
+    "price_npr": 1200
+  },
+  {
+    "hospital_name": "Mountain Medical Hospital",
+    "location": "Bhaktapur",
+    "service_name": "Chest X - Ray",
+    "category": "Imaging",
+    "price_npr": 850
+  },
+  {
+    "hospital_name": "Nagmati Laboratory",
+    "location": "Lalitpur",
+    "service_name": "Blood Glucose Test",
+    "category": "Lab",
+    "price_npr": 550
+  },
+  {
+    "hospital_name": "Nagmati Laboratory",
+    "location": "Lalitpur",
+    "service_name": "Urine Analysis",
+    "category": "Other",
+    "price_npr": 300
+  },
+  {
+    "hospital_name": "Nagmati Laboratory",
+    "location": "Lalitpur",
+    "service_name": "ECG",
+    "category": "Other",
+    "price_npr": 1000
+  },
+  {
+    "hospital_name": "Pashupati Clinic",
+    "location": "Lalitpur",
+    "service_name": "Procedure",
+    "category": "Cardiology",
+    "price_npr": 900
+  },
+  {
+    "hospital_name": "Pashupati Clinic",
+    "location": "Lalitpur",
+    "service_name": "Procedure",
+    "category": "Other",
+    "price_npr": 1400
+  }
+]

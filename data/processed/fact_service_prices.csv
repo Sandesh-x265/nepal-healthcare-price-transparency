@@ -1,0 +1,16 @@
+hospital_name,service_name,category,location,price_npr,date
+Patan Hospital,General OPD Consultation,,Lalitpur,50,2026-05-01
+Patan Hospital,Blood Test - CBC,Lab,Lalitpur,250,2026-05-01
+Teaching Hospital,OPD Registration,Consultation,Kathmandu,50,2026-05-02
+TUTH,MRI Brain,Imaging,"Maharajgunj, Kathmandu",6500,2026-05-03
+Gorkha Surgery Center,Appendectomy,Surgery,Pokhara,45000,2026-05-02
+Gorkha Surgery Center,CT Scan,Imaging,Pokhara,8000,2026-05-02
+Nagmati Laboratory,Blood Glucose Test,Lab,Lalitpur,550,2026-05-01
+Nagmati Laboratory,Urine Analysis,Lab,Lalitpur,300,2026-05-01
+Nagmati Laboratory,ECG,Cardiology,Lalitpur,1000,2026-05-03
+Pashupati Clinic,ECG,Cardiology,Lalitpur,900,2026-05-04
+Pashupati Clinic,Ultrasound,Imaging,Lalitpur,1400,2026-05-04
+Annapurna Health Center,MRI Brain,Imaging,Kathmandu,12500,2026-05-03
+Annapurna Health Center,General Consultation,Consultation,Kathmandu,600,2026-05-02
+Teaching Hospital,X-Ray,Imaging,Kathmandu,1200,2026-05-02
+TUTH,Blood Test - CBC,Lab,"Maharajgunj, Kathmandu",250,2026-05-03

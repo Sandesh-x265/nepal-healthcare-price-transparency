@@ -1,0 +1,16 @@
+hospital_name,service_name,price,price_currency,date
+Patan Hospital,General OPD Consultation,Rs. 50,NPR,2026-05-01
+Patan Hospital,Blood Test - CBC,Rs. 250,NPR,2026-05-01
+Teaching Hospital,OPD Registration,50,NPR,2026-05-02
+TUTH,MRI Brain,6500 NPR,NPR,2026-05-03
+Gorkha Surgery Center,Appendectomy,Rs. 45000,NPR,2026-05-02
+Gorkha Surgery Center,CT Scan,8000 NPR,NPR,2026-05-02
+Nagmati Laboratory,Blood Glucose Test,Rs550,NPR,2026-05-01
+Nagmati Laboratory,Urine Analysis,Rs 300,NPR,2026-05-01
+Nagmati Laboratory,ECG,NPR 1000,NPR,2026-05-03
+Pashupati Clinic,ECG,Rs. 900,NPR,2026-05-04
+Pashupati Clinic,Ultrasound,1400 NPR,NPR,2026-05-04
+Annapurna Health Center,MRI Brain,Rs. 12500,NPR,2026-05-03
+Annapurna Health Center,General Consultation,Rs.600,NPR,2026-05-02
+Teaching Hospital,X-Ray,Rs 1200,NPR,2026-05-02
+TUTH,Blood Test - CBC,250,NPR,2026-05-03

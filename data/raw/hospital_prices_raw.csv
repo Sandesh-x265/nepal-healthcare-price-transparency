@@ -1,0 +1,12 @@
+hospital_name,location,service_name,category,price_npr
+Annapurna Health Center,Kathmandu,Consultation,Consultation,600
+Annapurna Health Center,Kathmandu,Blood Test,Lab,450
+Annapurna Health Center,Kathmandu,MRI,Imaging,12500
+Mountain Medical Hospital,Bhaktapur,Consultation,Consultation,500
+Mountain Medical Hospital,Bhaktapur,Dental Cleaning,Dental,1200
+Mountain Medical Hospital,Bhaktapur,Chest X - Ray,Imaging,850
+Nagmati Laboratory,Lalitpur,Blood Glucose Test,Lab,550
+Nagmati Laboratory,Lalitpur,Urine Analysis,Other,300
+Nagmati Laboratory,Lalitpur,ECG,Other,1000
+Pashupati Clinic,Lalitpur,Procedure,Cardiology,900
+Pashupati Clinic,Lalitpur,Procedure,Other,1400
